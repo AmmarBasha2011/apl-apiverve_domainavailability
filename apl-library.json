@@ -1,20 +1,20 @@
 {
-  "name": "apiverve_domainavailability",
-  "package": "apiverve-domainavailability",
-  "version": "1.0.0",
-  "title": "مكتبة apiverve_domainavailability — مكتبة apiverve_domainavailability للغة APL للغة APL",
-  "description": "مكتبة apiverve_domainavailability للغة APL. كلمات عربية للغة APL تلف حزمة apiverve_domainavailability.",
-  "entry": "apiverve_domainavailability_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "apiverve-domainavailability"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "apiverve_domainavailability"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-apiverve_domainavailability"
+ "name": "apiverve_domainavailability",
+ "package": "apiverve-domainavailability",
+ "version": "1.0.0",
+ "title": "مكتبة apiverve_domainavailability للغة APL",
+ "description": "مكتبة apiverve_domainavailability للغة APL. كلمات عربية للغة APL تلف حزمة apiverve_domainavailability.",
+ "entry": "apiverve_domainavailability_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "apiverve-domainavailability"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "apiverve_domainavailability"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-apiverve_domainavailability"
 }
